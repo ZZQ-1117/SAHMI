@@ -69,6 +69,20 @@ The script `run_kraken.r` is included for convenience of running Kraken2Uniq and
 
 The output includes fastq files with Kraken NCBI taxonomic assignments for each read, an output file containing k-mer level taxonomic data, and Kraken standard, uniq, and MPA style reports.
 
+## 1.5. Taxid information
+
+The output FASTQ files from the calculation of kraken2, rather than those from krakenuniq, do not contain taxid information. This needs to be supplemented.
+
+`add_taxid_to_fastq.py`
+
+-   `--kraken_output` kraken_output file
+-   `--fq1` path to fastq 1 file from kraken2 calculating
+-   `--fq2` path to fastq 2 file from kraken2 calculating
+-   `--out1` output directory path: the first fastq
+-   `--out1` output directory path: the second fastq.
+
+The output includes fastq files (sample_1_taxid.fq and sample_2_taxid.fq).
+
 ## 2. Extract microbiome reads
 
 Microbiome reads next need to be extracted from the fastq files and the Kraken output file using the following scripts:
