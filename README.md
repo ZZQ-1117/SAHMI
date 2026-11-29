@@ -3,6 +3,10 @@ SAHMI: Single-cell Analysis of Host-Microbiome Interactions
 Bassel Ghaddar
 7/31/2022
 
+Zhaoqqian Zhong
+11/29/2026
+Adapt the GEXSCOPE V2 sequencing data of Singleron
+
 ## Introduction
 
 SAHMI enables the systematic recovery and denoising of microbial signals from genomic sequencing of host tissues. The pipeline consists of R command line functions that implement the following main steps which are further described below.
