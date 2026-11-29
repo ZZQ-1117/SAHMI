@@ -53,6 +53,20 @@ The script `run_kraken.r` is included for convenience of running Kraken2Uniq and
 -   `--kreport2mpa_path` path to kreport2mpa.py function (included in SAHMI/functions)
 -   `--paired` are fastq files paired end (T) or single-end/unpaired (F). Default is T.
 
+`run_kraken_zzq.r`
+
+-   `--sample` sample name
+-   `--fq1` path to fastq 1 file
+-   `--fq2` path to fastq 2 file
+-   `--out_path` output directory path
+-   `--ncbi_blast_path` path to ncbi-blast (see Kraken documentation for details)
+-   `--Kraken2Uniq_path` path to Kraken2 main 'kraken2' function
+-   `--kraken_database_path` path to kraken database
+-   `--kreport2mpa_path` path to kreport2mpa.py function (included in SAHMI/functions)
+-   `--paired` are fastq files paired end (T) or single-end/unpaired (F). Default is T
+-   `--threads` 24
+-   `--memory-mapping` indexing without loading RAM.
+
 The output includes fastq files with Kraken NCBI taxonomic assignments for each read, an output file containing k-mer level taxonomic data, and Kraken standard, uniq, and MPA style reports.
 
 ## 2. Extract microbiome reads
