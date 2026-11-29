@@ -127,6 +127,28 @@ The next step is tabulating k-mer statistics across individual barcodes using th
 
 Note that parameters for `sckmer_unpared.r` are the same but do not include `fa2`.
 
+`sckmer_gexscope_v2_sampling.r`
+
+-   `--sample_name` sample name
+-   `--fa1` path to microbiome fasta 1 file (sample\_1.fa)
+-   `--fa2` path to microbiome fasta 2 file (sample\_2.fa)
+-   `--microbiome_output_file` path to microbiome output file (sample.microbiome.output.txt)
+-   `kraken_report` path to kraken2uniq report (sample.kraken.report.txt)
+-   `mpa_report` path to mpa style report (sample.kraken.report.mpa.txt)
+-   `out_path` output path
+-   `nsample` max number of barcodes to sample per taxon ID
+-   `seed` random number setting
+
+`sckmer_gexscope_v2_no_sampling.r`
+
+-   `--sample_name` sample name
+-   `--fa1` path to microbiome fasta 1 file (sample\_1.fa)
+-   `--fa2` path to microbiome fasta 2 file (sample\_2.fa)
+-   `--microbiome_output_file` path to microbiome output file (sample.microbiome.output.txt)
+-   `kraken_report` path to kraken2uniq report (sample.kraken.report.txt)
+-   `mpa_report` path to mpa style report (sample.kraken.report.mpa.txt)
+-   `out_path` output path
+
 ## 4. Barcode level signal denoising (barcode k-mer correlation test)
 
 True taxa are detected on multiple barcodes and with a proprotional number of total and unique k-mer sequences across barcodes, measured as a significant Spearman correlation between the number of total and unique k-mers across barcodes. We demonstrate this using example data from Zhang et al., Cell Reports 2019 for a gastric metaplasia sample positive for Helicobacter pylori. Running SAHMI steps 1-3 generates the Kraken report and sckmer.txt.
