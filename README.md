@@ -127,7 +127,8 @@ The next step is tabulating k-mer statistics across individual barcodes using th
 
 Note that parameters for `sckmer_unpared.r` are the same but do not include `fa2`.
 
-`sckmer_gexscope_v2_sampling.r`
+
+`sckmer_gexscope_v2_sampling.r` Use sampling analysis, default 100
 
 -   `--sample_name` sample name
 -   `--fa1` path to microbiome fasta 1 file (sample\_1.fa)
@@ -139,7 +140,8 @@ Note that parameters for `sckmer_unpared.r` are the same but do not include `fa2
 -   `nsample` max number of barcodes to sample per taxon ID
 -   `seed` random number setting
 
-`sckmer_gexscope_v2_no_sampling.r`
+
+`sckmer_gexscope_v2_no_sampling.r` Without using sampling analysis, all calculations need to be done, which takes a long time.
 
 -   `--sample_name` sample name
 -   `--fa1` path to microbiome fasta 1 file (sample\_1.fa)
