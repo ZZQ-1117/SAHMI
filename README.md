@@ -78,6 +78,7 @@ The output includes fastq files with Kraken NCBI taxonomic assignments for each 
 The output FASTQ files from the calculation of kraken2, rather than those from krakenuniq, do not contain taxid information. This needs to be supplemented.
 
 `add_taxid_to_fastq.py`
+`add_taxid_to_fastq_stream.py`
 
 -   `--kraken_output` kraken_output file
 -   `--fq1` path to fastq 1 file from kraken2 calculating
