@@ -120,6 +120,7 @@ Microbiome reads next need to be extracted from the fastq files and the Kraken o
 -   `target_taxon` Target taxon, e.g. g__Brucella; default is all
 
 The outputs are fasta files for microbiome reads and a microbiome output file.
+
 The output results obtained from `extract_microbiome_output.r` may not be complete. Therefore, it is recommended to use `extract_microbiome_output_chunked.r` for filtering.
 
 ## 3. Single-cell k-mer analysis
