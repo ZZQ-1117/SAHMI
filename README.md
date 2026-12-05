@@ -108,7 +108,19 @@ Microbiome reads next need to be extracted from the fastq files and the Kraken o
 -   `mpa_report` path to mpa style report (sample.kraken.report.mpa.txt)
 -   `out_path` output path
 
+`extract_microbiome_output_chunked.r`
+
+-   `--sample_name` sample name
+-   `--output_file` path to kraken output file (sample.output.txt
+-   `kraken_report` path to kraken2uniq report (sample.kraken.report.txt)
+-   `mpa_report` path to mpa style report (sample.kraken.report.mpa.txt)
+-   `out_path` output path
+-   `keep_original` keep original Kraken2 output file; logical type; default is T
+-   `chunk_size` number of Kraken2 output lines per chunk. integer type; default is 100000
+-   `target_taxon` Target taxon, e.g. g__Brucella; default is all
+
 The outputs are fasta files for microbiome reads and a microbiome output file.
+The output results obtained from `extract_microbiome_output.r` may not be complete. Therefore, it is recommended to use `extract_microbiome_output_chunked.r` for filtering.
 
 ## 3. Single-cell k-mer analysis
 
